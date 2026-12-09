@@ -1,0 +1,430 @@
+/*!****************************!*\
+  !*** css ./src/styles.css ***!
+  \****************************/
+:root {
+    --gold: #B99A55;
+    --beige: #F7EBD5;
+    --bordau: #641B24;
+    --black: #171513;
+    scrollbar-color: var(--beige) var(--black);
+    /* thumb color | track color */
+    scrollbar-width: thin;
+}
+
+/*Gloock, Libre Franklin*/
+@font-face {
+    font-family: "fancy";
+    src: url(a16a6c6fc7e14427c781.woff2) format("woff2");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: gloock;
+    src: url(6f7230b4b4e5aa3b5296.woff2) format("woff2");
+}
+
+@font-face {
+    font-family: libre;
+    src: url(74ce0b932e2bc2a62053.woff2) format("woff2");
+}
+
+@font-face {
+    font-family: libreitalic;
+    src: url(d53fc957ffc0bf908e0e.Identifier) format("woff2");
+}
+
+
+body {
+    background-color: var(--black);
+    margin: 0;
+    padding-top: 0;
+    font-family: "fancy", arial, sans-serif;
+}
+
+nav {
+    margin-top: 0;
+    background-color: var(--black);
+    color: var(--gold);
+    position: fixed;
+    top: 0;
+    z-index: 100;
+    display: grid;
+    grid-template-columns: 6fr 1fr 1fr 1fr;
+    width: 100%;
+    padding: 1vh;
+    padding-right: 4vw;
+    padding-left: 30px;
+
+    border-bottom: 2px var(--gold) solid;
+}
+
+nav button {
+    background-color: var(--black);
+    color: var(--gold);
+    border: none;
+    font-size: large;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+
+nav button:last-of-type {
+    margin-right: 5vw;
+}
+
+#hero-section {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, .5), rgba(0, 0, 0, .7)),
+        url(90fd684ee158001e35f7.jpg);
+    width: 100%;
+    height: auto;
+    min-height: 100vh;
+    padding-top: 20vh;
+    background-position: center;
+    /* the default choice */
+    background-position: center top;
+    /* keep the top of the photo, for example a candle flame */
+    background-position: 70% center;
+    /* shift the focus to the right */
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 40px;
+
+
+}
+
+
+.goldies {
+    color: var(--gold);
+}
+
+.beige {
+    color: var(--beige);
+}
+
+.yellow-button {
+    background-color: var(--gold);
+    color: var(--black);
+    border: none;
+    border-radius: 25px;
+    padding: 10px 15px;
+}
+
+.the-name {
+    font-weight: bold;
+    font-family: fancy;
+}
+
+.ticket-div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20vh;
+}
+
+.ticket {
+    background-color: var(--beige);
+    border: 10px var(--gold) dashed;
+    padding: 5vh 5vw;
+
+    border-radius: 25px;
+    corner-shape: scoop;
+    font-size: 20px;
+    box-shadow: 0 0 0 10px var(--beige);
+    outline-offset: 10px;
+    outline: 10px solid var(--gold);
+}
+
+.attendance {
+    display: flex;
+    justify-content: start;
+    gap: 20px;
+}
+
+.lastP {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.crement {
+    background-color: var(--beige);
+    border: 1px var(--black) solid;
+    border-radius: 90px;
+    padding: 0 30px;
+}
+
+.crement:hover,
+.boardBackground,
+.boardNav,
+.boardButtons {
+    background-color: var(--bordau);
+    /************************************************************/
+    color: var(--beige);
+}
+
+.crement:active {
+    box-shadow: 2.5px 2.5px var(--gold);
+}
+
+.book {
+    background-color: var(--black);
+    color: var(--beige);
+    border: none;
+    border-radius: 25px;
+    padding: 2vh 2vw;
+}
+
+.book:hover {
+    background-color: var(--bordau);
+}
+
+.book:active {
+    box-shadow: 5px 5px var(--black);
+}
+
+h2 {
+    font-size: 56px;
+}
+
+.yellow-button:hover {
+    background-color: var(--black);
+    color: var(--gold);
+    padding: 15px 25px;
+}
+
+.homeActs {
+    /*
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-items: center;
+    gap: 2rem;*/
+    padding: 8vh 15vw 30vh 15vw;
+
+    font-family: libre;
+
+    display: grid;
+    gap: 0;
+}
+
+@media(min-width:48rem) {
+    .homeActs {
+        grid-template-columns: repeat(3, 1fr)
+    }
+
+    .actDiv+.actDiv {
+        border-left: 2px var(--gold) solid;
+        padding-left: 2.5vw;
+        padding-right: 2.5vw;
+    }
+}
+
+.actAct {
+    color: var(--gold);
+}
+
+.actName {
+    color: var(--beige);
+    font-family: gloock;
+}
+
+.actP {
+    color: var(--beige);
+}
+
+/************************************************/
+/*menu page*/
+.beigeBackground {
+    background-color: var(--beige);
+}
+
+.italic {
+    font-family: fancy;
+    font-size: 30px;
+    font-weight: 500;
+    color: var(--gold);
+    margin-bottom: 0;
+}
+
+.menuContent {
+    /*clockwise*/
+    padding: 20vh 5vw 15vh 8vw;
+
+}
+
+.hOne {
+    font-family: gloock;
+    font-size: 70px;
+    font-weight: 500;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.intro {
+    font-family: libre;
+    font-size: larger;
+    font-weight: 300;
+    margin-top: 0;
+}
+
+.menuDiv {
+    font-family: gloock;
+}
+
+.title {
+    color: var(--black);
+    margin-bottom: 0;
+}
+
+.subtitle {
+    color: var(--black);
+}
+
+.dish-name {
+    font-size: larger;
+}
+
+.description {
+    font-family: libreitalic;
+    font-style: italic;
+}
+
+.price {
+    color: var(--black);
+}
+
+.beigeNav {
+    background-color: var(--beige);
+    color: var(--black);
+    border-bottom: 2px var(--black) solid;
+}
+
+.menuButtons {
+    background-color: var(--beige);
+    color: var(--black);
+}
+
+.activePageMenu {
+    color: var(--gold)
+}
+
+
+.hDiv {
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    gap: 20px;
+    align-items: last baseline;
+
+    border-bottom: 5px var(--black) double;
+    padding-bottom: 0;
+
+    margin-bottom: 20px;
+
+}
+
+
+.leader {
+    flex: 1;
+    /* grows to fill all the free space */
+    border-bottom: 2px dotted currentColor;
+    opacity: 0.5;
+    transform: translateY(-0.25em);
+    /* lifts the dots up to the text baseline */
+}
+
+.itemss {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(22rem, 1fr));
+
+}
+
+.item-row {
+    display: flex;
+    align-items: baseline;
+    /* aligns the text, so the line sits at text level */
+    gap: 0.75rem;
+}
+
+.dish-name,
+.price {
+    margin: 0;
+}
+
+/**********************/
+/*ABOUT PAGE*/
+.boardNav {
+    color: var(--gold);
+    margin: 0;
+    border-bottom: 2px var(--gold) solid;
+}
+
+.activePageBoard {
+    color: var(--beige);
+}
+
+.abouth1 {
+    font-family: gloock;
+    font-size: 80px;
+    font-weight: 500;
+    color: var(--beige);
+
+}
+
+.aboutP {
+    font-family: libre;
+    font-size: 30px;
+    max-width: 80vw;
+    color: var(--beige);
+}
+
+.picture {
+    background-image: url(5fe55017881f38995081.jpg);
+    width: 100%;
+    height: auto;
+    min-height: 100vh;
+    padding-top: 20vh;
+    background-position: center;
+    /* the default choice */
+    background-position: center top;
+    /* keep the top of the photo, for example a candle flame */
+    background-position: 70% center;
+    /* shift the focus to the right */
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    margin: 5rem 0 5rem 0;
+}
+
+.info {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    margin-top: 3.5rem;
+    padding-top: 2.5rem;
+    border-top: 3px double #f3e8d0;
+
+    margin-bottom: 5rem;
+    font-family: gloock;
+    font-weight: lighter;
+    font-size: large;
+}
+
+.info-title {
+    font-size: 1.5rem;
+    color: #e8c36e;
+    margin: 0 0 0.4rem;
+}
+
+.info-text {
+    margin: 0;
+    line-height: 1.6;
+    color: #f3e8d0;
+}
